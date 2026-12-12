@@ -1,5 +1,5 @@
 🕘️更新时间,#genre#
-2026-12-11 16:00:05,https://live.chinacert.cftest5.cn/cnmg/live/608807420
+2026-12-12 09:17:38,https://live.chinacert.cftest5.cn/cnmg/live/608807420
 
 📺央视频道,#genre#
 CCTV-1,https://live.chinacert.cftest5.cn/cnmg/live/608807420
@@ -104,11 +104,11 @@ CCTV-17,http://0000505.xyz:8888/rtp/239.76.252.238:9000
 香港卫视,https://stream1.freetv.fun/5335c88a9a7d8b74173b491f480d4f94e8d3bd596af54478106aa2399e6c7917.m3u8
 香港卫视,https://stream1.freetv.fun/ae7eaf28d8610cdc1651ef6a1f7dbb24b49c5a87627d0d881330afaea37a1616.m3u8
 香港卫视,http://webcast.hkstv.tv/livestream/mutfysrq/playlist.m3u8
+浙江卫视,http://zwebl02.cztv.com/live/channel01720Pnew.m3u8?auth_key=1796979931-fff9a1e574dcd2b074c53bad69b19439-0-96c56abb5753f483acf5ce776668eac4
 浙江卫视,http://ali-xwl.cztv.com/live/channel011080Plxw.m3u8
 浙江卫视,http://ali-xwl.cztv.com/live/channel01720Plxw.m3u8
 浙江卫视,http://api.kkitv.itv888.cn:8080/hls/urjqjvyf41q/index.m3u8
 浙江卫视,https://iptv.catvod.com/catvod.php?id=zjws
-浙江卫视,http://iptv.huuc.edu.cn/hls/zjhd.m3u8
 湖南卫视,https://hlsbkmgsplive.miguvideo.com/wd-hunanhd-2500/01.m3u8?&HlsSubType=&encrypt=
 湖南卫视,https://hlsbkmgsplive.miguvideo.com/wd-hunanhd-1200/01.m3u8?&HlsSubType=&encrypt=
 湖南卫视,http://api.kkitv.itv888.cn:8080/hls/hoxiunz7ce/index.m3u8
@@ -165,11 +165,11 @@ CCTV-17,http://0000505.xyz:8888/rtp/239.76.252.238:9000
 河北卫视,http://event.pull.hebtv.com/jishi/weishi_tingyun.m3u8
 河北卫视,http://b.xiongnas.top:8888/rtp/239.3.1.148:8072
 河北卫视,http://www.huijie5421.cn:8800/rtp/239.49.8.114:8000
+河南卫视,http://tvcdn.stream3.hndt.com/tv/65c4a6d5017e1000b2b6ea2500000000_transios/playlist.m3u8?wsSecret=ff6cf6b08741f251c733cdb5f9a66f79&wsTime=1796994383
 河南卫视,https://iptv.catvod.com/catvod.php?id=hnws
 河南卫视,http://b.xiongnas.top:8888/rtp/239.3.1.50:8184
 河南卫视,http://www.huijie5421.cn:8800/rtp/239.49.8.29:8000
 河南卫视,http://0000505.xyz:8888/rtp/239.76.253.202:9000
-河南卫视,http://0000505.xyz:8888/rtp/239.76.246.202:1234
 吉林卫视,http://api.kkitv.itv888.cn:8080/hls/b6dl8yuvu/index.m3u
 吉林卫视,https://iptv.catvod.com/catvod.php?id=jlws
 吉林卫视,https://live.chinacert.cftest5.cn/cnmg/live/947472500
