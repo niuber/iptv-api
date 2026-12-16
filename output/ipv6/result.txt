@@ -1,5 +1,5 @@
 🕘️更新时间,#genre#
-2026-12-16 11:33:02,https://live.chinacert.cftest5.cn/cnmg/live/608807420
+2026-12-17 02:43:59,https://live.chinacert.cftest5.cn/cnmg/live/608807420
 
 📺央视频道,#genre#
 CCTV-1,https://live.chinacert.cftest5.cn/cnmg/live/608807420
@@ -165,7 +165,7 @@ CCTV-17,http://0000505.xyz:8888/rtp/239.76.252.238:9000
 河北卫视,http://event.pull.hebtv.com/jishi/weishi_tingyun.m3u8
 河北卫视,http://b.xiongnas.top:8888/rtp/239.3.1.148:8072
 河北卫视,http://www.huijie5421.cn:8800/rtp/239.49.8.114:8000
-河南卫视,http://tvcdn.stream3.hndt.com/tv/65c4a6d5017e1000b2b6ea2500000000_transios/playlist.m3u8?wsSecret=22e7512813a5714af0e9fb49ee4d5b93&wsTime=1797368918
+河南卫视,http://tvcdn.stream3.hndt.com/tv/65c4a6d5017e1000b2b6ea2500000000_transios/playlist.m3u8?wsSecret=35debb716db9e71b6a06886980aef945&wsTime=1797426086
 河南卫视,https://iptv.catvod.com/catvod.php?id=hnws
 河南卫视,http://b.xiongnas.top:8888/rtp/239.3.1.50:8184
 河南卫视,http://www.huijie5421.cn:8800/rtp/239.49.8.29:8000
