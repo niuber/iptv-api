@@ -1,7 +1,7 @@
-更新时间: 2026-12-23 19:16:48（北京时间）仅供娱乐，切勿商用。
+更新时间: 2026-12-24 16:32:12（北京时间）仅供娱乐，切勿商用。
 
 更新时间,#genre#
-2026-12-23 19:16:48,http://kakaxi.indevs.in/Disclaimer.mp4
+2026-12-24 16:32:12,http://kakaxi.indevs.in/Disclaimer.mp4
 
 央视频道,#genre#
 CCTV1,http://101.35.240.114:88/live.php?id=CCTV1$仅供娱乐
@@ -48,8 +48,8 @@ CCTV17,http://101.35.240.114:88/live.php?id=CCTV17
 贵州卫视,http://101.35.240.114:88/live.php?id=贵州卫视
 天津卫视,http://101.35.240.114:88/live.php?id=天津卫视
 安徽卫视,http://101.35.240.114:88/live.php?id=安徽卫视
-山东卫视,http://101.35.240.114:88/live.php?id=山东卫视4K
 山东卫视,http://101.35.240.114:88/live.php?id=山东卫视
+山东卫视,http://101.35.240.114:88/live.php?id=山东卫视4K
 辽宁卫视,http://101.35.240.114:88/live.php?id=辽宁卫视
 黑龙江卫视,http://101.35.240.114:88/live.php?id=黑龙江卫视
 吉林卫视,http://101.35.240.114:88/live.php?id=吉林卫视
@@ -79,6 +79,7 @@ baby丶贝贝,https://lunbo.ottiptv.cc/douyu/431460
 奇光主播e,https://lunbo.ottiptv.cc/douyu/11849873
 奇光主播q,https://lunbo.ottiptv.cc/douyu/12560807
 Poison丶冰冰,https://lunbo.ottiptv.cc/douyu/74374
+怡宝妹妹丶,https://lunbo.ottiptv.cc/douyu/434971
 Only丶邵氏,https://lunbo.ottiptv.cc/douyu/4246519
 米尼影院,https://lunbo.ottiptv.cc/douyu/7642724
 苹果Zei甜,https://lunbo.ottiptv.cc/douyu/1174353
@@ -107,12 +108,11 @@ Only丶邵氏,https://lunbo.ottiptv.cc/douyu/4246519
 周星驰的直播间,https://lunbo.ottiptv.cc/douyu/8257039
 小涛讲电影V,https://lunbo.ottiptv.cc/douyu/8415464
 周星星,https://lunbo.ottiptv.cc/huya/11342412
-新橙記Orange丶,https://lunbo.ottiptv.cc/huya/30590779
 武林萌主唐小姐,https://lunbo.ottiptv.cc/huya/11336726
 天天影社,https://lunbo.ottiptv.cc/huya/29808803
 偶看见常威在打来福,https://lunbo.ottiptv.cc/huya/30627334
+涂涂观影团,https://lunbo.ottiptv.cc/huya/30513350
 7喜先生,https://lunbo.ottiptv.cc/huya/11342421
 古惑仔,https://lunbo.ottiptv.cc/yy/1458015189
 港片 喜剧 动作,https://lunbo.ottiptv.cc/yy/1355480591
-恐怖电影,https://lunbo.ottiptv.cc/yy/24066336
 林正英经典,https://lunbo.ottiptv.cc/yy/1351505899
