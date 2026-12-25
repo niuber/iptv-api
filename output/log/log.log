@@ -9589,3 +9589,46 @@
 2026-12-24T21:05:58+00:00 INFO    [run=aed4a419c8724bb5a770f72b7f9671b0 phase=statistics event=statistics.finished] 频道统计完成：测试 204，有效 93
 2026-12-24T21:05:58+00:00 INFO    [run=aed4a419c8724bb5a770f72b7f9671b0 phase=complete event=run.summary] 更新摘要
 2026-12-24T21:05:58+00:00 INFO    [run=aed4a419c8724bb5a770f72b7f9671b0 phase=complete event=run.finished] 更新完成！总耗时：02:21
+2026-12-25T04:48:39+00:00 INFO    [event=application.started] IPTV-API 版本: 3.0.0 (构建时间: 2026-08-07 11:45:59)
+2026-12-25T04:48:39+00:00 INFO    [event=version.available] 发现新版本：当前 3.0.0，最新 3.1.0，请访问 https://github.com/Guovin/iptv-api/releases/tag/3.1.0
+2026-12-25T04:48:39+00:00 INFO    [phase=prepare event=network.ipv6.checking] 🛜 正在检查当前网络是否支持IPv6...
+2026-12-25T04:48:39+00:00 WARNING [phase=prepare event=network.ipv6.unsupported] 当前网络不支持IPv6，别担心，IPv6的结果会被保存下来
+2026-12-25T04:48:39+00:00 INFO    [run=0144a514be794c2bbeceab97f3a9a551 phase=prepare event=run.started] 性能模式: auto → balance，可用资源: 4.0 CPU / 15.61 GB，并发: 测速 8、媒体探测 2、源抓取 8
+2026-12-25T04:48:39+00:00 INFO    [run=0144a514be794c2bbeceab97f3a9a551 phase=prepare event=channels.catalog_loaded] 频道目录已加载：白名单 0，黑名单 3，台标 21
+2026-12-25T04:48:39+00:00 INFO    [run=0144a514be794c2bbeceab97f3a9a551 phase=fetch event=sources.subscribe.summary] 订阅源数量：6，订阅白名单数量：0，停用地址数量：6，有效总数量：6
+2026-12-25T04:48:39+00:00 INFO    [run=0144a514be794c2bbeceab97f3a9a551 phase=fetch event=progress.started] 正在进行获取订阅源  0/6
+2026-12-25T04:48:39+00:00 INFO    [run=0144a514be794c2bbeceab97f3a9a551 phase=fetch event=sources.epg.summary] EPG源数量：1，EPG白名单数量：0，停用地址数量：0，有效总数量：1
+2026-12-25T04:48:39+00:00 INFO    [run=0144a514be794c2bbeceab97f3a9a551 phase=fetch event=progress.started] 正在进行获取EPG源  0/1
+2026-12-25T04:48:40+00:00 WARNING [run=0144a514be794c2bbeceab97f3a9a551 phase=fetch event=request.retrying] 🔄 请求http://e.erw.cc/e.xml.gz失败，正在进行第1次重试...
+2026-12-25T04:48:40+00:00 INFO    [run=0144a514be794c2bbeceab97f3a9a551 phase=fetch event=progress.updated] 正在进行获取订阅源  1/6 (16%)  剩余 5
+2026-12-25T04:48:40+00:00 INFO    [run=0144a514be794c2bbeceab97f3a9a551 phase=fetch event=progress.updated] 正在进行获取订阅源  2/6 (33%)  剩余 4
+2026-12-25T04:48:40+00:00 ERROR   [run=0144a514be794c2bbeceab97f3a9a551 phase=fetch event=source.parse_failed] http://e.erw.cc/e.xml.gz 出错：❌ 请求http://e.erw.cc/e.xml.gz失败，已达到最大重试次数
+2026-12-25T04:48:40+00:00 INFO    [run=0144a514be794c2bbeceab97f3a9a551 phase=fetch event=progress.updated] 正在进行获取EPG源  1/1 (100%)  剩余 0
+2026-12-25T04:48:40+00:00 INFO    [run=0144a514be794c2bbeceab97f3a9a551 phase=fetch event=sources.epg.finished] EPG源: ✅ 有效地址数量：1，⛔ 停用地址数量：0
+2026-12-25T04:48:40+00:00 INFO    [run=0144a514be794c2bbeceab97f3a9a551 phase=fetch event=progress.finished] 正在进行获取EPG源  1/1  匹配 0 个频道
+2026-12-25T04:48:41+00:00 INFO    [run=0144a514be794c2bbeceab97f3a9a551 phase=fetch event=progress.updated] 正在进行获取订阅源  3/6 (50%)  剩余 3
+2026-12-25T04:48:41+00:00 INFO    [run=0144a514be794c2bbeceab97f3a9a551 phase=fetch event=progress.updated] 正在进行获取订阅源  4/6 (66%)  剩余 2
+2026-12-25T04:48:41+00:00 INFO    [run=0144a514be794c2bbeceab97f3a9a551 phase=fetch event=progress.updated] 正在进行获取订阅源  5/6 (83%)  剩余 1
+2026-12-25T04:48:43+00:00 INFO    [run=0144a514be794c2bbeceab97f3a9a551 phase=fetch event=progress.updated] 正在进行获取订阅源  6/6 (100%)  剩余 0
+2026-12-25T04:48:43+00:00 INFO    [run=0144a514be794c2bbeceab97f3a9a551 phase=fetch event=sources.subscribe.finished] 订阅源: ✅ 有效地址数量：6，⛔ 停用地址数量：0
+2026-12-25T04:48:43+00:00 INFO    [run=0144a514be794c2bbeceab97f3a9a551 phase=fetch event=progress.finished] 正在进行获取订阅源  6/6  未匹配 5262
+2026-12-25T04:49:34+00:00 INFO    [run=0144a514be794c2bbeceab97f3a9a551 phase=aggregate event=channels.aggregated] 频道数据聚合完成：56 个频道，3386 个接口（IPv4 2981 / IPv6 405）
+2026-12-25T04:49:34+00:00 INFO    [run=0144a514be794c2bbeceab97f3a9a551 phase=speed_test event=speed_test.planned] 总接口数量: 3384, 需要进行测速的接口数量: 204
+2026-12-25T04:49:34+00:00 INFO    [run=0144a514be794c2bbeceab97f3a9a551 phase=speed_test event=progress.started] 测速  0/204
+2026-12-25T04:49:34+00:00 INFO    [run=0144a514be794c2bbeceab97f3a9a551 phase=speed_test event=progress.updated] 测速  1/204 (0%)  有效 1  失败 0  CCTV-1
+2026-12-25T04:49:44+00:00 INFO    [run=0144a514be794c2bbeceab97f3a9a551 phase=speed_test event=progress.updated] 测速  21/204 (10%)  有效 9  失败 12  CCTV-1
+2026-12-25T04:50:01+00:00 INFO    [run=0144a514be794c2bbeceab97f3a9a551 phase=speed_test event=progress.updated] 测速  41/204 (20%)  有效 16  失败 25  CCTV-1
+2026-12-25T04:50:09+00:00 INFO    [run=0144a514be794c2bbeceab97f3a9a551 phase=speed_test event=progress.updated] 测速  62/204 (30%)  有效 25  失败 37  CCTV-1
+2026-12-25T04:50:21+00:00 INFO    [run=0144a514be794c2bbeceab97f3a9a551 phase=speed_test event=progress.updated] 测速  82/204 (40%)  有效 35  失败 47  CCTV-2
+2026-12-25T04:50:30+00:00 INFO    [run=0144a514be794c2bbeceab97f3a9a551 phase=speed_test event=progress.updated] 测速  102/204 (50%)  有效 43  失败 59  CCTV-4
+2026-12-25T04:50:40+00:00 INFO    [run=0144a514be794c2bbeceab97f3a9a551 phase=speed_test event=progress.updated] 测速  123/204 (60%)  有效 54  失败 69  CCTV-8
+2026-12-25T04:50:47+00:00 INFO    [run=0144a514be794c2bbeceab97f3a9a551 phase=speed_test event=progress.updated] 测速  143/204 (70%)  有效 67  失败 76  广东卫视
+2026-12-25T04:50:59+00:00 INFO    [run=0144a514be794c2bbeceab97f3a9a551 phase=speed_test event=progress.updated] 测速  164/204 (80%)  有效 79  失败 85  安徽卫视
+2026-12-25T04:51:12+00:00 INFO    [run=0144a514be794c2bbeceab97f3a9a551 phase=speed_test event=progress.updated] 测速  184/204 (90%)  有效 87  失败 97  广西卫视
+2026-12-25T04:51:26+00:00 INFO    [run=0144a514be794c2bbeceab97f3a9a551 phase=speed_test event=progress.updated] 测速  204/204 (100%)  有效 94  失败 110  四川卫视
+2026-12-25T04:51:26+00:00 INFO    [run=0144a514be794c2bbeceab97f3a9a551 phase=speed_test event=speed_test.artifacts_written] 测速明细已写入 output/log/speed_test.log，有效结果已写入 output/log/result.log
+2026-12-25T04:51:26+00:00 INFO    [run=0144a514be794c2bbeceab97f3a9a551 phase=speed_test event=progress.finished] 测速  204/204  有效 94  失败 110
+2026-12-25T04:51:26+00:00 INFO    [run=0144a514be794c2bbeceab97f3a9a551 phase=output event=output.written] 结果文件生成完成：更新 3 个文件
+2026-12-25T04:51:26+00:00 INFO    [run=0144a514be794c2bbeceab97f3a9a551 phase=statistics event=statistics.finished] 频道统计完成：测试 204，有效 94
+2026-12-25T04:51:26+00:00 INFO    [run=0144a514be794c2bbeceab97f3a9a551 phase=complete event=run.summary] 更新摘要
+2026-12-25T04:51:26+00:00 INFO    [run=0144a514be794c2bbeceab97f3a9a551 phase=complete event=run.finished] 更新完成！总耗时：02:47
